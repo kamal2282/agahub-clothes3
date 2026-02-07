@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agahub Clothes</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f7f7f7; color:#222; }
+    header { background:#111; color:#fff; padding:20px; }
+    nav { display:flex; justify-content:space-between; align-items:center; }
+    nav a { color:#fff; margin-left:15px; text-decoration:none; font-weight:bold; }
+    .hero { padding:80px 20px; text-align:center; background:#fff; }
+    .hero h1 { font-size:42px; margin-bottom:10px; }
+    .hero p { font-size:18px; color:#555; }
+    .btn { display:inline-block; margin-top:20px; padding:12px 30px; background:#111; color:#fff; text-decoration:none; border-radius:4px; }
+    .products { padding:60px 20px; max-width:1100px; margin:auto; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+    .card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 5px 15px rgba(0,0,0,0.05); text-align:center; }
+    .card img { max-width:100%; border-radius:6px; }
+    footer { background:#111; color:#fff; text-align:center; padding:20px; margin-top:40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>Agahub</h2>
+      <div>
+        <a href="#">Ana səhifə</a>
+        <a href="#products">Məhsullar</a>
+        <a href="#contact">Əlaqə</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Stilin Buradan Başlayır</h1>
+    <p>Minimalist. Rahat. Gündəlik geyimlər.</p>
+    <a class="btn" href="#products">İndi Al</a>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Məhsullar</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x350" alt="T-shirt" />
+        <h3>Basic T‑Shirt</h3>
+        <p>Rahat və gündəlik istifadə üçün.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x350" alt="Sweatshirt" />
+        <h3>Sweatshirt</h3>
+        <p>Sokak stili sevənlər üçün.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x350" alt="Hoodie" />
+        <h3>Hoodie</h3>
+        <p>Hər mövsüm üçün ideal.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2026 Agahub Clothes | Instagram: @agahubclothes</p>
+  </footer>
+</body>
+</html>
